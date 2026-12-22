@@ -154,7 +154,7 @@ http://localhost:8501
 
 Add screenshots of your running application here.
 
-![Application Screenshot]("C:\Users\HP\OneDrive\Pictures\Screenshots\App ss.png")
+![Application Screenshot]("App ss.png")
 
 ## 🧠 Key Concepts Demonstrated
 
