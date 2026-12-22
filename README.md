@@ -188,8 +188,7 @@ Aspiring Generative AI / Machine Learning Engineer.
 
 GitHub: https://github.com/Patu90
 
-LinkedIn: linkedin.com/in/prathamesh-suryawanshi-5ab539215
+LinkedIn: [https://www.linkedin.com/in/prathamesh-suryawanshi-5ab539215](https://www.linkedin.com/in/prathamesh-suryawanshi-5ab539215)
 
 ---
 
-**Note:** This project was developed for learning and demonstration purposes. Generated emails should be reviewed before being used for actual business communication.
