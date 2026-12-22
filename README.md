@@ -30,8 +30,6 @@ This project automates part of that business development process using Generativ
 
 ## 🏗️ Architecture
 
-![Project Architecture](imgs/architecture.png)
-
 ### Application Workflow
 
 1. User enters a company's career page URL.
@@ -156,7 +154,7 @@ http://localhost:8501
 
 Add screenshots of your running application here.
 
-![Application Screenshot](imgs/img.png)
+![Application Screenshot]("C:\Users\HP\OneDrive\Pictures\Screenshots\App ss.png")
 
 ## 🧠 Key Concepts Demonstrated
 
