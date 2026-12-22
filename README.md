@@ -154,7 +154,7 @@ http://localhost:8501
 
 Add screenshots of your running application here.
 
-![Application Screenshot]("App ss.png")
+![GenAI Cold Email Generator](App%20ss.png)
 
 ## 🧠 Key Concepts Demonstrated
 
